@@ -3,7 +3,7 @@
 
 package:
   name: r-automap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9f17322f57e5439df1a8cbaeacec605c6685558cf62f4dec0529bf900c6d98ed
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
